@@ -1,0 +1,11 @@
+{
+ "renames": {
+  "Zenon": "ZenonP",
+  "K1IncA1PUBCU": "K1IncA1PUBCUP",
+  "K1BT1PU": "K1BT1PUS"
+ },
+ "changes": {
+  "IED_RENAME": 3,
+  "IP_SHIFT": 2
+ }
+}

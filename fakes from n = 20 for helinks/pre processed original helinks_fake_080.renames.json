@@ -1,0 +1,9 @@
+{
+ "renames": {
+  "K1BT1PU": "K1BT1PUP",
+  "K1BT1BCU": "K1BT1BCUP"
+ },
+ "changes": {
+  "IED_RENAME": 2
+ }
+}

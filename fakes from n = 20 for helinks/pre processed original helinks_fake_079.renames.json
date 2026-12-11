@@ -1,0 +1,10 @@
+{
+ "renames": {
+  "Zenon": "ZenonA",
+  "K1BT1PU": "K1BT1PUS"
+ },
+ "changes": {
+  "IED_RENAME": 2,
+  "IP_SHIFT": 1
+ }
+}
