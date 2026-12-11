@@ -1,0 +1,34 @@
+n,r,m
+(:IED {name: E02A103_S}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.48, name: E (10.0.19.48), apName: E})"
+(:IED {name: E02A103_S}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.82, name: F (10.0.19.82), apName: F})"
+(:IED {name: E01A103_}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.47, name: E (10.0.19.47), apName: E})"
+(:IED {name: E01A103_}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.81, name: F (10.0.19.81), apName: F})"
+(:IED {name: F60_0201}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.36, name: S1 (10.0.19.36), apName: S1})"
+(:IED {name: F60_0201}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 169.254.10.22, name: S2 (169.254.10.22), apName: S2})"
+(:IED {name: F60_0201}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 169.254.10.22, name: S3 (169.254.10.22), apName: S3})"
+(:IED {name: F60_0201}),[:USES_ACCESSPOINT],"(:AccessPoint {name: P1, apName: P1})"
+(:IED {name: F60_0201}),[:USES_ACCESSPOINT],"(:AccessPoint {name: P2, apName: P2})"
+(:IED {name: F60_0201}),[:F60_TRIP_G_GSE],(:MAC {address: 01-0C-CD-01-02-02})
+"(:AccessPoint {ip: 10.0.19.36, name: S1 (10.0.19.36), apName: S1})",[:USES_GATEWAY],(:Gateway {ip: 127.0.0.1})
+"(:AccessPoint {ip: 169.254.10.22, name: S2 (169.254.10.22), apName: S2})",[:USES_GATEWAY],(:Gateway {ip: 127.0.0.1})
+"(:AccessPoint {ip: 169.254.10.22, name: S3 (169.254.10.22), apName: S3})",[:USES_GATEWAY],(:Gateway {ip: 127.0.0.1})
+(:MAC {address: 01-0C-CD-01-02-02}),[:F60_TRIP_G_GOOSE],(:IED {name: E02A103_S})
+(:IED {name: REL670_0101}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.35, name: S1 (10.0.19.35), apName: S1})"
+(:IED {name: REL670_0101}),[:REL670_TRIP_G_GSE],(:MAC {address: 01-0C-CD-01-01-02})
+"(:AccessPoint {ip: 10.0.19.35, name: S1 (10.0.19.35), apName: S1})",[:USES_GATEWAY],(:Gateway {ip: 169.254.20.254})
+(:MAC {address: 01-0C-CD-01-01-02}),[:REL670_TRIP_G_GOOSE],(:IED {name: E01A103_})
+(:IED {name: E03A103_}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.83, name: F (10.0.19.83), apName: F})"
+(:IED {name: E03A103_}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.49, name: E (10.0.19.49), apName: E})"
+(:IED {name: E03A103_}),[:CONTROL_DATASET_GSE],(:MAC {address: 01-0C-CD-01-00-02})
+(:MAC {address: 01-0C-CD-04-01-03}),[:MSVCB02_SMV],(:IED {name: E03A101_S})
+(:MAC {address: 01-0C-CD-01-00-02}),[:CONTROL_DATASET_GOOSE],(:IED {name: E03A101_S})
+(:IED {name: E03A101_S}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.37, name: E (10.0.19.37), apName: E})"
+(:IED {name: E03A101_S}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.70, name: F (10.0.19.70), apName: F})"
+(:IED {name: E03A101_S}),[:CONTROL_DATASET_GSE],(:MAC {address: 01-0C-CD-01-00-03})
+(:MAC {address: 01-0C-CD-01-00-03}),[:CONTROL_DATASET_GOOSE],(:IED {name: E02A103_S})
+(:MAC {address: 01-0C-CD-01-00-03}),[:CONTROL_DATASET_GOOSE],(:IED {name: E01A103_})
+(:MAC {address: 01-0C-CD-01-00-03}),[:CONTROL_DATASET_GOOSE],(:IED {name: E03A103_})
+(:IED {name: E03A102_}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.0.19.67, name: F (10.0.19.67), apName: F})"
+(:IED {name: E03A102_}),[:CONTROL_DATASET_GSE],(:MAC {address: 01-0C-CD-01-00-04})
+(:IED {name: E03A102_}),[:MSVCB02_SMV],(:MAC {address: 01-0C-CD-04-01-03})
+(:MAC {address: 01-0C-CD-01-00-04}),[:CONTROL_DATASET_GOOSE],(:IED {name: E03A101_S})

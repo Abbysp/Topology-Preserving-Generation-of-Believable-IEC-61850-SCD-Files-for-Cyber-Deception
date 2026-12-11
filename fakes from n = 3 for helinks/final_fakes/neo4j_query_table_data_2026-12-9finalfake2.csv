@@ -1,0 +1,37 @@
+n,r,m
+(:MAC {address: 01-0C-CD-04-00-01}),[:SMVCB1_GOOSE],(:IED {name: K1BT1PUA})
+(:IED {name: K1IncB1MU}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.11.2, name: SAM600ServerModel (10.10.11.2), apName: SAM600ServerModel})"
+(:IED {name: K1IncB1MU}),[:SMVCB1_SMV],(:MAC {address: 01-0C-CD-04-01-FF})
+"(:AccessPoint {ip: 10.10.11.2, name: SAM600ServerModel (10.10.11.2), apName: SAM600ServerModel})",[:USES_GATEWAY],(:Gateway {ip: 192.0.2.1})
+(:MAC {address: 01-0C-CD-04-01-FF}),[:SMVCB1_GOOSE],(:IED {name: K1BT1PUA})
+(:IED {name: K1BT1MU}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.16.3, name: SAM600ServerModel (10.10.16.3), apName: SAM600ServerModel})"
+(:IED {name: K1BT1MU}),[:SMVCB1_SMV],(:MAC {address: 01-0C-CD-04-00-00})
+"(:AccessPoint {ip: 10.10.16.3, name: SAM600ServerModel (10.10.16.3), apName: SAM600ServerModel})",[:USES_GATEWAY],(:Gateway {ip: 192.0.2.1})
+(:MAC {address: 01-0C-CD-04-00-00}),[:SMVCB1_GOOSE],(:IED {name: K1BT1PUA})
+(:IED {name: K1BT1PUA}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.16.2, name: S1 (10.10.16.2), apName: S1})"
+(:IED {name: K1BT1PUA}),[:GOCB01_GSE],(:MAC {address: 01-0C-CD-01-00-01})
+(:IED {name: K1BT1PUA}),[:GOCB02_GSE],(:MAC {address: 01-0C-CD-01-00-02})
+"(:AccessPoint {ip: 10.10.16.2, name: S1 (10.10.16.2), apName: S1})",[:USES_GATEWAY],(:Gateway {ip: 127.0.0.1})
+(:MAC {address: 01-0C-CD-01-00-01}),[:GOCB01_GOOSE],(:IED {name: K1IncA1PUBCUA})
+(:MAC {address: 01-0C-CD-01-00-01}),[:GOCB01_GOOSE],(:IED {name: K1IncB1PUBCUP})
+(:MAC {address: 01-0C-CD-01-00-02}),[:GOCB02_GOOSE],(:IED {name: K1IncA1PUBCUA})
+(:MAC {address: 01-0C-CD-01-00-02}),[:GOCB02_GOOSE],(:IED {name: K1IncB1PUBCUP})
+(:IED {name: K1IncA1PUBCUA}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.10.1, name: S1 (10.10.10.1), apName: S1})"
+(:IED {name: K1IncA1PUBCUA}),[:GCB1_GSE],(:MAC {address: 01-0C-CD-01-00-05})
+(:IED {name: K1IncA1PUBCUA}),[:GCB2_GSE],(:MAC {address: 01-0C-CD-01-00-00})
+"(:AccessPoint {ip: 10.10.10.1, name: S1 (10.10.10.1), apName: S1})",[:USES_GATEWAY],(:Gateway {ip: 0.0.0.0})
+(:MAC {address: 01-0C-CD-01-00-05}),[:GCB1_GOOSE],(:IED {name: K1BT1BCUP})
+(:MAC {address: 01-0C-CD-01-00-00}),[:GCB2_GOOSE],(:IED {name: K1BT1BCUP})
+(:IED {name: K1IncB1PUBCUP}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.11.1, name: S1 (10.10.11.1), apName: S1})"
+(:IED {name: K1IncB1PUBCUP}),[:GCB1_GSE],(:MAC {address: 01-0C-CD-01-00-03})
+(:IED {name: K1IncB1PUBCUP}),[:GCB2_GSE],(:MAC {address: 01-0C-CD-01-00-04})
+"(:AccessPoint {ip: 10.10.11.1, name: S1 (10.10.11.1), apName: S1})",[:USES_GATEWAY],(:Gateway {ip: 192.0.2.1})
+(:MAC {address: 01-0C-CD-01-00-03}),[:GCB1_GOOSE],(:IED {name: K1BT1BCUP})
+(:MAC {address: 01-0C-CD-01-00-04}),[:GCB2_GOOSE],(:IED {name: K1BT1BCUP})
+(:IED {name: K1BT1BCUP}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.16.1, name: AP1 (10.10.16.1), apName: AP1})"
+"(:AccessPoint {ip: 10.10.16.1, name: AP1 (10.10.16.1), apName: AP1})",[:USES_GATEWAY],(:Gateway {ip: 192.168.2.1})
+(:IED {name: ZenonS}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.0.1, name: S1 (10.10.0.1), apName: S1})"
+"(:AccessPoint {ip: 10.10.10.2, name: SAM600ServerModel (10.10.10.2), apName: SAM600ServerModel})",[:USES_GATEWAY],(:Gateway {ip: 192.0.2.1})
+"(:AccessPoint {ip: 10.10.0.1, name: S1 (10.10.0.1), apName: S1})",[:USES_GATEWAY],(:Gateway {ip: 10.10.0.1})
+(:IED {name: K1IncA1MU}),[:USES_ACCESSPOINT],"(:AccessPoint {ip: 10.10.10.2, name: SAM600ServerModel (10.10.10.2), apName: SAM600ServerModel})"
+(:IED {name: K1IncA1MU}),[:SMVCB1_SMV],(:MAC {address: 01-0C-CD-04-00-01})

@@ -1,0 +1,17 @@
+{
+ "threshold": 0.95,
+ "fallback": false,
+ "final_from_candidate": {
+  "final_fake_01.scd": "preprocessedss2v2_fake_008.scd",
+  "final_fake_02.scd": "preprocessedss2v2_fake_011.scd",
+  "final_fake_03.scd": "preprocessedss2v2_fake_005.scd"
+ },
+ "clique": [
+  "preprocessedss2v2.scd",
+  "preprocessedss2v2_fake_005.scd",
+  "preprocessedss2v2_fake_008.scd",
+  "preprocessedss2v2_fake_011.scd",
+  "preprocessedss2v2_fake_012.scd",
+  "preprocessedss2v2_fake_015.scd"
+ ]
+}

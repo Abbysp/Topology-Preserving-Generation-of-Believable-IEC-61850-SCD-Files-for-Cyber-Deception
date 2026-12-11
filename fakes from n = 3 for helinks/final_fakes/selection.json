@@ -1,0 +1,19 @@
+{
+ "threshold": 0.99,
+ "fallback": false,
+ "final_from_candidate": {
+  "final_fake_01.scd": "pre processed original helinks_fake_014.scd",
+  "final_fake_02.scd": "pre processed original helinks_fake_002.scd",
+  "final_fake_03.scd": "pre processed original helinks_fake_009.scd"
+ },
+ "clique": [
+  "pre processed original helinks.scd",
+  "pre processed original helinks_fake_002.scd",
+  "pre processed original helinks_fake_006.scd",
+  "pre processed original helinks_fake_009.scd",
+  "pre processed original helinks_fake_010.scd",
+  "pre processed original helinks_fake_011.scd",
+  "pre processed original helinks_fake_014.scd",
+  "pre processed original helinks_fake_015.scd"
+ ]
+}
