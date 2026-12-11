@@ -1,0 +1,10 @@
+{
+ "renames": {
+  "E03A101_": "E03A101_A",
+  "E03A103_": "E03A103_S"
+ },
+ "changes": {
+  "IED_RENAME": 2,
+  "IP_SHIFT": 3
+ }
+}

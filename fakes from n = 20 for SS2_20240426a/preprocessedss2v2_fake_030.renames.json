@@ -1,0 +1,14 @@
+{
+ "renames": {
+  "E03A101_": "E03A101_P",
+  "E03A103_": "E03A103_S",
+  "E02A103_": "E02A103_A",
+  "REL670_0102": "REL670_0103",
+  "F60_0202": "F60_0201"
+ },
+ "changes": {
+  "IED_RENAME": 5,
+  "IP_SHIFT": 2,
+  "AP_DUPLICATION": 1
+ }
+}
