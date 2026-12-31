@@ -1,7 +1,5 @@
 # Topology-Preserving Generation of Believable IEC 61850 SCD Files for Cyber Deception
 
-Artifact for the ASIACCS 2027 submission of the same title.
-
 The code reads one real IEC 61850 SCD file and generates fake SCD files from it.
 The fakes keep the communication topology of the real file, so they can be used as
 believable decoys. The pipeline has four stages.
